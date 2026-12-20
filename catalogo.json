@@ -1,7 +1,7 @@
 {
   "version": 1,
   "fecha": "2026-12-19",
-  "revision": 1,
+  "revision": 2,
   "promociones": [
     {
       "entidad": [
@@ -2167,9 +2167,134 @@
         "Bancard"
       ],
       "verificada": "2026-12-19"
+    },
+    {
+      "clave": "sudameris-ecop",
+      "entidad": [
+        "Sudameris"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Ecop (Colonias Unidas)"
+      ],
+      "dias": [
+        "ju"
+      ],
+      "diaTexto": "Primer jueves del mes",
+      "afin": [
+        "Visa crédito",
+        "Mastercard crédito"
+      ],
+      "pos": [
+        "Bancard"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": null,
+      "per": "Mensual",
+      "desde": "2026-07-01",
+      "hasta": "2026-12-31",
+      "ultimoDia": "2026-12-03",
+      "nota": "Locales CCU adheridos. Pago por POS Infonet. Límite mensual por cuenta.",
+      "src": "https://www.sudameris.com.py/descargas/documentos/6ae399c59b50c909326678/B%26C-estacionesCCU-ECOP-06.07.26.pdf",
+      "verificada": "2026-12-19",
+      "sinMapa": true
+    },
+    {
+      "clave": "sudameris-enex",
+      "entidad": [
+        "Sudameris"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Enex"
+      ],
+      "dias": [
+        "lu"
+      ],
+      "diaTexto": "Primer lunes del mes",
+      "afin": [
+        "Visa crédito",
+        "Mastercard crédito"
+      ],
+      "pos": [
+        "Bancard"
+      ],
+      "pct": 20,
+      "pctTxt": "20% app · 10% en estación",
+      "limite": 600000,
+      "tope": null,
+      "per": "Mensual",
+      "desde": "2026-07-01",
+      "hasta": "2026-12-31",
+      "ultimoDia": "2026-12-07",
+      "nota": "Límite por cuenta y mes. Las bases especifican el canal de pago Sudameris y la red Infonet.",
+      "src": "https://www.sudameris.com.py/descargas/documentos/6ae3999250906043756303/B%26C-ENEX-APPMIENEX-JULIO26v2.pdf",
+      "verificada": "2026-12-19",
+      "sinMapa": true,
+      "tiers": [
+        {
+          "t": "App Mi Enex",
+          "pct": 20,
+          "limite": 600000,
+          "tope": null
+        },
+        {
+          "t": "En la estación",
+          "pct": 10,
+          "limite": 600000,
+          "tope": null
+        }
+      ]
+    },
+    {
+      "clave": "sudameris-copetrol",
+      "entidad": [
+        "Sudameris"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Copetrol"
+      ],
+      "dias": [
+        "d15"
+      ],
+      "diaTexto": "Día 15 de cada mes",
+      "afin": [
+        "Visa crédito",
+        "Mastercard crédito"
+      ],
+      "pos": [
+        "Bancard"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 600000,
+      "tope": null,
+      "per": "Mensual",
+      "desde": "2026-07-01",
+      "hasta": "2026-12-31",
+      "ultimoDia": "2026-12-15",
+      "nota": "El límite mensual por cuenta se comparte entre las estaciones adheridas y la app Vamos.",
+      "src": "https://www.sudameris.com.py/descargas/documentos/6ae3994e556dd654412354/B%26C-COPETROL-JULIO26v2.pdf",
+      "verificada": "2026-12-19",
+      "sinMapa": true
     }
   ],
   "cambios": [
+    {
+      "fecha": "2026-12-19",
+      "detalle": "Sudameris · Ecop (Colonias Unidas) · nueva ficha del 20% · vencida"
+    },
+    {
+      "fecha": "2026-12-19",
+      "detalle": "Sudameris · Enex · nueva ficha del 20% · vencida"
+    },
+    {
+      "fecha": "2026-12-19",
+      "detalle": "Sudameris · Copetrol · nueva ficha del 20% · vencida"
+    },
     {
       "fecha": "2026-12-19",
       "detalle": "Cooperativa Ypacaraí · Todas las estaciones · vencida"
