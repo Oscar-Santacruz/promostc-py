@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fecha": "2026-12-20",
-  "revision": 3,
+  "fecha": "2026-12-21",
+  "revision": 4,
   "promociones": [
     {
       "entidad": [
@@ -30,7 +30,7 @@
       "nota": "Todos los miércoles de octubre.",
       "src": "https://www.cooperativaypacarai.com.py/noticias/miercoles-de-combustible-167",
       "clave": "py-01",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -73,7 +73,7 @@
       "nota": "Tope 60.000 con QR y 30.000 con tarjeta física, por cuenta y mes. No aplica en tiendas de conveniencia.",
       "src": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1791460732.pdf",
       "clave": "py-02",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -102,7 +102,7 @@
       "nota": "Versión anterior, todos los días.",
       "src": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1784217351.pdf",
       "clave": "py-03",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -182,7 +182,7 @@
       "src": "https://pinoza.coop.py/",
       "clave": "py-06",
       "pendiente": true,
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -251,7 +251,7 @@
       "src": "https://www.cmcp.org.py/tarjetas",
       "clave": "py-08",
       "finMes": true,
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -278,7 +278,7 @@
       "src": "https://www.cmcp.org.py/tarjetas",
       "clave": "py-09",
       "finMes": true,
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -569,7 +569,7 @@
       "nota": "Crédito Visa BNF en estaciones adheridas por POS Bancard. Límite de compra compartido entre emblemas.",
       "src": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Estaciones_de_Servicio_2026_nov_9acd6a57ed.pdf",
       "clave": "py-22",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -614,7 +614,7 @@
       "nota": "Los topes son de compra por mes y por cliente (titular y adicional comparten). Solo crédito por POS de Bancard; sin prepagas. No aplica a Personal Bank.",
       "src": "https://www.itau.com.py/beneficios2/Detalle?b=16914&c=31291",
       "clave": "py-23",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -641,7 +641,7 @@
       "src": "https://www.familiar.com.py/promociones-tarjetas?236ef13f_page=8",
       "clave": "py-24",
       "sinMapa": true,
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -674,7 +674,7 @@
       "nota": "Límite mensual por tarjeta. Pago físico o QR por Infonet de Bancard en locales adheridos. No acumulable.",
       "src": "https://www.bancop.com.py/public/7093a4c25173ad50f871f30f1be3360d.pdf",
       "clave": "py-25",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -707,7 +707,7 @@
       "src": "https://www.bancop.com.py/public/4789100de7c8e17858def5c8bd646869.pdf",
       "clave": "py-26",
       "sinMapa": true,
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -755,13 +755,13 @@
       "nota": "El máximo mensual de Gs. 200.000 por cuenta se calcula aplicando el porcentaje al límite de compra de cada tarjeta. Solo combustible en Shell del Grupo MAO por Infonet. No acumulable. Excluye prepagas.",
       "src": "https://fic.com.py/promociones/promo-martes-combustibles/",
       "clave": "py-27",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
         "Banco GNB"
       ],
-      "via": "QR GNB o Copetrol Vamos",
+      "via": "Tarjeta física, Apple Pay, Google Pay o QR",
       "tipo": "Banco",
       "emblemas": [
         "Copetrol"
@@ -805,13 +805,13 @@
       "per": "Mensual",
       "desde": "2026-07-06",
       "hasta": "2026-12-28",
-      "nota": "Solo crédito Mastercard GNB. Titular y adicionales comparten el límite mensual por cuenta. El adicional por QR aplica en la app GNB o en Copetrol Vamos en locales seleccionados.",
+      "nota": "Solo Mastercard de crédito GNB en Bancard. Titular y adicionales comparten el límite mensual por cuenta. Los 5 puntos extra son exclusivos del QR en la app GNB o Copetrol Vamos en locales seleccionados. Las bases no detallan la tasa de las billeteras. No acumulable.",
       "src": "https://www.beneficiosbancognb.com.py/imagenes/3872_bases-y-condiciones-copetrol-.v2.pdf",
       "clave": "py-29",
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -844,7 +844,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -875,7 +875,7 @@
       "nota": "Solo desde la app Petrosur en estaciones adheridas. El beneficio no aplica al pagar por POS.",
       "src": "https://www.beneficiosbancognb.com.py/imagenes/5122_bases-y-condiciones-petrosur-002-.pdf",
       "clave": "py-31",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -906,7 +906,7 @@
       "nota": "Excluye el diésel Euro 5 (diésel común). Pago exclusivo desde Premmia en estaciones adheridas. Titular y adicionales comparten el límite de compra semanal.",
       "src": "https://www.beneficiosbancognb.com.py/imagenes/4261_bases-y-condiciones-petrobras-oct.pdf",
       "clave": "py-32",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -958,7 +958,7 @@
       "nota": "Límite mensual por cuenta compartido entre titular y adicionales. Solo POS Infonet y app Copetrol en estaciones adheridas.",
       "src": "https://api.solar.com.py/documents/584/Copetrol_S.A_Bases_y_condiciones_2026_V06.docx.pdf",
       "clave": "py-33",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1008,7 +1008,7 @@
       "nota": "Todos los sábados y solo pagando desde la app Mi Enex con la tarjeta Zeta registrada. No vale por POS ni QR. 33 estaciones Enex habilitadas.",
       "src": "https://www.zbanco.com.py/uploads/7a92b66f-9c9d-4d2f-96ff-a2ba148123aa.pdf",
       "clave": "py-34",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1052,7 +1052,7 @@
       "nota": "El beneficio no aplica en la app de la estación. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-35",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1096,7 +1096,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-36",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1140,7 +1140,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-37",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1177,7 +1177,7 @@
       "nota": "El beneficio no aplica en la app de la estación. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-38",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1214,7 +1214,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-39",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1251,7 +1251,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-40",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1288,7 +1288,7 @@
       "nota": "El beneficio no aplica en la app de la estación. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-41",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1325,7 +1325,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-42",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1398,7 +1398,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-44",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1435,7 +1435,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-45",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1472,7 +1472,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-46",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "entidad": [
@@ -1509,7 +1509,7 @@
       "nota": "Participan Bella Vista, Encarnación, Capitán Miranda, Alto Vera, Hohenau y Obligado. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-47",
-      "verificada": "2026-12-20",
+      "verificada": "2026-12-21",
       "sinMapa": true
     },
     {
@@ -1547,7 +1547,7 @@
       "nota": "Solo Radio Curuguaty, Ruta PY13 casi Gaspar Rodríguez de Francia. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-48",
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "reducto-petrosur",
@@ -1574,7 +1574,7 @@
       "nota": "Descuento directo en combustible. La publicación no precisa tope ni vigencia.",
       "src": "https://coopreducto.coop.py/convenios/",
       "pendiente": true,
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "laguna-sati-petrosur",
@@ -1601,7 +1601,7 @@
       "nota": "Descuento directo en combustible. La publicación no precisa tope ni vigencia.",
       "src": "https://www.lagunasati.coop.py/tarjeta-cabal/",
       "pendiente": true,
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "coomecipar-petrosur-pos",
@@ -1631,7 +1631,7 @@
         "Bancard"
       ],
       "via": "Tarjeta física",
-      "verificada": "2026-12-20",
+      "verificada": "2026-12-21",
       "sinMapa": true
     },
     {
@@ -1659,7 +1659,7 @@
       "nota": "El 5% de descuento en la app se aplica por separado del 15% de reintegro en el extracto. El límite de compra no indica período. La última carga habilitada es el martes 28/12/2027, anterior a ambas fechas de cierre publicadas.",
       "src": "https://www.coomecipar.coop.py/bases-y-condiciones/337",
       "via": "App Petrosur",
-      "verificada": "2026-12-20",
+      "verificada": "2026-12-21",
       "ultimoDia": "2027-12-28",
       "diaTexto": "Martes"
     },
@@ -1690,7 +1690,7 @@
       "src": "https://coopexsanjo.org.py/wp-content/uploads/bases-y-condiciones-Nov.-Dic.-2026.pdf",
       "finMes": true,
       "sinMapa": true,
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "itau-personal-shell",
@@ -1720,7 +1720,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "familiar-hn",
@@ -1746,7 +1746,7 @@
       "hasta": "2026-12-31",
       "nota": "Confirmá las estaciones adheridas y los topes en la ficha del banco.",
       "src": "https://www.familiar.com.py/promociones-tarjetas",
-      "verificada": "2026-12-20",
+      "verificada": "2026-12-21",
       "sinMapa": true
     },
     {
@@ -1780,7 +1780,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "bancop-chortitzer",
@@ -1813,7 +1813,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "bancop-ccu-petrobras",
@@ -1846,7 +1846,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "bancop-shell-laso",
@@ -1880,7 +1880,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "interfisa-copetrol",
@@ -1914,7 +1914,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "interfisa-unfi",
@@ -1948,7 +1948,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "interfisa-capiibary",
@@ -1982,7 +1982,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "interfisa-santarosa",
@@ -2016,7 +2016,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "interfisa-sanroque",
@@ -2025,7 +2025,8 @@
       ],
       "tipo": "Banco",
       "emblemas": [
-        "Shell San Roque (Carapeguá)"
+        "Shell San Roque (San Roque González)",
+        "Shell Carapeguá"
       ],
       "dias": [
         "ju"
@@ -2044,13 +2045,13 @@
       "per": "Mensual",
       "desde": "2026-04-20",
       "hasta": "2027-03-01",
-      "nota": "Ruta PY01, km 95. Solo locales de las bases. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
-      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20SHELL%20SAN%20ROQUE4.pdf",
+      "nota": "San Roque González, ruta PY01 km 103. Carapeguá, ruta PY01 km 87 y circunvalación de la ruta Mcal. López, incluye tienda Shell. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-shell-san-roque-1.pdf",
       "sinMapa": true,
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "interfisa-liberacion",
@@ -2084,7 +2085,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "interfisa-alces",
@@ -2119,7 +2120,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "interfisa-sanlorenzo",
@@ -2153,7 +2154,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "interfisa-laso",
@@ -2187,7 +2188,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
     },
     {
       "clave": "sudameris-ecop",
@@ -2219,7 +2220,7 @@
       "ultimoDia": "2026-12-03",
       "nota": "Locales CCU adheridos. Pago por POS Infonet. Límite mensual por cuenta.",
       "src": "https://www.sudameris.com.py/descargas/documentos/6ae399c59b50c909326678/B%26C-estacionesCCU-ECOP-06.07.26.pdf",
-      "verificada": "2026-12-20",
+      "verificada": "2026-12-21",
       "sinMapa": true
     },
     {
@@ -2252,7 +2253,7 @@
       "ultimoDia": "2026-12-07",
       "nota": "Límite por cuenta y mes. Las bases especifican el canal de pago Sudameris y la red Infonet.",
       "src": "https://www.sudameris.com.py/descargas/documentos/6ae3999250906043756303/B%26C-ENEX-APPMIENEX-JULIO26v2.pdf",
-      "verificada": "2026-12-20",
+      "verificada": "2026-12-21",
       "sinMapa": true,
       "tiers": [
         {
@@ -2299,7 +2300,7 @@
       "ultimoDia": "2026-12-15",
       "nota": "El límite mensual por cuenta se comparte entre las estaciones adheridas y la app Vamos.",
       "src": "https://www.sudameris.com.py/descargas/documentos/6ae3994e556dd654412354/B%26C-COPETROL-JULIO26v2.pdf",
-      "verificada": "2026-12-20",
+      "verificada": "2026-12-21",
       "sinMapa": true
     },
     {
@@ -2349,10 +2350,840 @@
       "nota": "Solo en los locales Puma del listado oficial. Límite mensual por cuenta compartido con adicionales. No acumulable. Excluye prepagas, Gourmet, Bancard Check y empresariales.",
       "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PUMA%20ENERGY.pdf",
       "sinMapa": true,
-      "verificada": "2026-12-20"
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-baldone",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petrobras Baldone (Pedro Juan Caballero y Salto del Guairá)"
+      ],
+      "dias": [
+        "ma"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 25,
+      "pctTxt": "20% o 25% según tarjeta",
+      "limite": 1000000,
+      "tope": 250000,
+      "per": "Mensual",
+      "desde": "2026-10-01",
+      "hasta": "2027-10-31",
+      "nota": "En PJC, Truck Center, S.C., Centro, Estrella, Tte. Herrero y Mcal. López. En Salto del Guairá, Av. Paraguay y Pedro Juan Caballero. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROBRAS%20BALDONE2.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21",
+      "tiers": [
+        {
+          "t": "Classic y Gold",
+          "pct": 20,
+          "limite": 1000000,
+          "tope": 200000
+        },
+        {
+          "t": "Visa Platinum, Infinite y Mastercard Black",
+          "pct": 25,
+          "limite": 1000000,
+          "tope": 250000
+        }
+      ]
+    },
+    {
+      "clave": "interfisa-las-juanas",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petrobras (Las Juanas)",
+        "Petrosur (Las Juanas)",
+        "Petromax (Las Juanas)"
+      ],
+      "dias": [
+        "todos"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 10,
+      "pctTxt": "10%",
+      "limite": 1000000,
+      "tope": 100000,
+      "per": "Mensual",
+      "desde": "2026-01-01",
+      "hasta": "2026-12-31",
+      "nota": "Solo Itacuá, Puente, Juanas, San Pedro, Bella Vista, Cambyretá y Graneros. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20LAS%20JUANAS.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-karol",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petrosur (Karol)",
+        "Petropar (Karol)",
+        "Puma (Karol)",
+        "Compasa (Karol)"
+      ],
+      "dias": [
+        "todos"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-09-03",
+      "hasta": "2027-09-30",
+      "nota": "Solo Petrosur La Paloma y Katueté, Petropar y Puma Katueté, Puma en Anahí y Compasa cerca del cruce Curuguaty. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20KAROL%20S.A3.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-redondo",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petropar Redondo (Carapeguá)"
+      ],
+      "dias": [
+        "ju"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black Gold"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-07-02",
+      "hasta": "2027-07-31",
+      "nota": "Ruta PY01 km 87, Aguai’y. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROPAR%20REDONDO4.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-arpe",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petrochaco Grupo Arpe (Carapeguá)"
+      ],
+      "dias": [
+        "mi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-07-16",
+      "hasta": "2027-07-31",
+      "nota": "Ruta PY01, camino a Nueva Italia. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROCHACO%20GRUPO%20ARPE3.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-mbokaja",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petropar Mbokaja (Carapeguá)"
+      ],
+      "dias": [
+        "mi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-07-16",
+      "hasta": "2027-07-31",
+      "nota": "Ruta PY01, camino a Nueva Italia, entrada de Carapeguá. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROPAR%20MBOKAJA.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-la-curva",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petrochaco La Curva"
+      ],
+      "dias": [
+        "mi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-07-17",
+      "hasta": "2027-09-30",
+      "nota": "Ruta Ypacaraí–Pirayú, frente a Av. Paso Puente. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROCHACO%20LA%20CURVA1.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-acahay",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Copetrol Acahay"
+      ],
+      "dias": [
+        "mi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-10-01",
+      "hasta": "2027-11-30",
+      "nota": "Calle Varlois Rivarola. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20COPETROL%20ACAHAY32.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-santani",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Copetrol Santaní (San Estanislao)"
+      ],
+      "dias": [
+        "vi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 10,
+      "pctTxt": "10%",
+      "limite": 1000000,
+      "tope": 100000,
+      "per": "Mensual",
+      "desde": "2026-01-20",
+      "hasta": "2026-12-31",
+      "nota": "Calle San José frente al Hotel Santa Helena. Hasta 6 cuotas sin intereses. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20COPETROL%20SANTANI2.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-castellano",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Copetrol Castellano"
+      ],
+      "dias": [
+        "sa"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-08-31",
+      "hasta": "2027-08-31",
+      "nota": "Solo Cruce 6000, Defensores, rotonda y Villa del Rosario, Av. Mcal. López y 16 Proyectadas. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/BYC%20COPETROL%20CASTELLANO.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-tega-oil",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Tega Oil (Ybytymí)"
+      ],
+      "dias": [
+        "vi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-08-01",
+      "hasta": "2027-09-30",
+      "nota": "14 de Mayo, Rivarola Kue. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20TEGA%20OIL.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-petrosur-santa-rosa",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petrosur Santa Rosa (Santa Rosa del Aguaray)"
+      ],
+      "dias": [
+        "todos"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "15% o 20% según tarjeta",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-10-01",
+      "hasta": "2027-10-01",
+      "nota": "Barrio Santa Ana, ruta 8 km 324. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROSUR.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21",
+      "tiers": [
+        {
+          "t": "Classic y Gold",
+          "pct": 15,
+          "limite": 1000000,
+          "tope": 150000
+        },
+        {
+          "t": "Visa Platinum, Infinite y Mastercard Black",
+          "pct": 20,
+          "limite": 1000000,
+          "tope": 200000
+        }
+      ]
+    },
+    {
+      "clave": "interfisa-bakunovich",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petrobras Bakunovich (Encarnación)"
+      ],
+      "dias": [
+        "todos"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 10,
+      "pctTxt": "10%",
+      "limite": 1000000,
+      "tope": 100000,
+      "per": "Mensual",
+      "desde": "2026-01-21",
+      "hasta": "2026-12-31",
+      "nota": "Av. Caballero y Mcal. Estigarribia, Mcal. Estigarribia y Cerro Corá, o ruta 6 km 1. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROBRAS%20BAKUNOVICH%201.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-petronor",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Shell Petronor (Pedro Juan Caballero)"
+      ],
+      "dias": [
+        "mi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 15,
+      "pctTxt": "10% o 15% según tarjeta",
+      "limite": 1000000,
+      "tope": 150000,
+      "per": "Mensual",
+      "desde": "2026-11-12",
+      "hasta": "2027-11-12",
+      "nota": "Solo los cinco locales indicados en las bases. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/BYC%20PETRONOR%20ENERGIA%20V1.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21",
+      "tiers": [
+        {
+          "t": "Classic y Gold",
+          "pct": 10,
+          "limite": 1000000,
+          "tope": 100000
+        },
+        {
+          "t": "Visa Platinum, Infinite y Mastercard Black",
+          "pct": 15,
+          "limite": 1000000,
+          "tope": 150000
+        }
+      ]
+    },
+    {
+      "clave": "interfisa-monte-alto",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petropar Monte Alto (San Estanislao)"
+      ],
+      "dias": [
+        "lu"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-11-30",
+      "hasta": "2027-12-31",
+      "nota": "Av. Gral. Bernardino Caballero. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROPAR%20MONTE%20ALTO.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-petropar-pjc",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Petropar PJC (Pedro Juan Caballero)"
+      ],
+      "dias": [
+        "vi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 15,
+      "pctTxt": "10% o 15% según tarjeta",
+      "limite": 1000000,
+      "tope": 150000,
+      "per": "Mensual",
+      "desde": "2026-12-04",
+      "hasta": "2027-12-31",
+      "nota": "Brasil y Campeones del 65. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROPAR%20PJC.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21",
+      "tiers": [
+        {
+          "t": "Classic y Gold",
+          "pct": 10,
+          "limite": 1000000,
+          "tope": 100000
+        },
+        {
+          "t": "Visa Platinum, Infinite y Mastercard Black",
+          "pct": 15,
+          "limite": 1000000,
+          "tope": 150000
+        }
+      ]
+    },
+    {
+      "clave": "interfisa-corona-paraguari",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Corona Paraguarí"
+      ],
+      "dias": [
+        "mi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-08-01",
+      "hasta": "2027-09-30",
+      "nota": "Ruta Paraguarí–Villarrica y ruta 1. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20CORONA%20PARAGUARI.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-corona-tres-m",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Corona Parador Tres M (Ybycuí)"
+      ],
+      "dias": [
+        "mi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-06-01",
+      "hasta": "2027-05-16",
+      "nota": "Av. Gral. Bernardino Caballero y Fulgencio Yegros. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20CORONA%20PARADOR%20TRES%20M.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-obregon",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Puma Comercial Obregón (Colonia Río Verde)"
+      ],
+      "dias": [
+        "todos"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 15,
+      "pctTxt": "15%",
+      "limite": 1000000,
+      "tope": 150000,
+      "per": "Mensual",
+      "desde": "2026-01-02",
+      "hasta": "2026-12-31",
+      "nota": "Ruta PY08, Dr. Blas Garay. Hasta 6 cuotas sin intereses. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20COMERCIAL%20OBREGON1.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
+    },
+    {
+      "clave": "interfisa-parador-carapegua",
+      "entidad": [
+        "Banco Interfisa"
+      ],
+      "tipo": "Banco",
+      "emblemas": [
+        "Corona Parador Carapeguá",
+        "Copetrol Parador Carapeguá"
+      ],
+      "dias": [
+        "mi"
+      ],
+      "afin": [
+        "Classic",
+        "Gold",
+        "Visa Platinum",
+        "Infinite",
+        "Mastercard Black"
+      ],
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 1000000,
+      "tope": 200000,
+      "per": "Mensual",
+      "desde": "2026-11-12",
+      "hasta": "2027-11-30",
+      "nota": "Ruta D027 km 84, Carapeguá. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PARADOR%20CARAPEGUA.pdf",
+      "sinMapa": true,
+      "pos": [
+        "Bancard"
+      ],
+      "verificada": "2026-12-21"
     }
   ],
   "cambios": [
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco GNB · Copetrol · Tarjeta física, Apple Pay, Google Pay o QR · cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Shell San Roque (San Roque González), Shell Carapeguá · cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petrobras Baldone (Pedro Juan Caballero y Salto del Guairá) · nueva ficha del 25% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petrobras (Las Juanas), Petrosur (Las Juanas), Petromax (Las Juanas) · nueva ficha del 10% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petrosur (Karol), Petropar (Karol), Puma (Karol), Compasa (Karol) · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petropar Redondo (Carapeguá) · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petrochaco Grupo Arpe (Carapeguá) · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petropar Mbokaja (Carapeguá) · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petrochaco La Curva · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Copetrol Acahay · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Copetrol Santaní (San Estanislao) · nueva ficha del 10% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Copetrol Castellano · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Tega Oil (Ybytymí) · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petrosur Santa Rosa (Santa Rosa del Aguaray) · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petrobras Bakunovich (Encarnación) · nueva ficha del 10% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Shell Petronor (Pedro Juan Caballero) · nueva ficha del 15% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petropar Monte Alto (San Estanislao) · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Petropar PJC (Pedro Juan Caballero) · nueva ficha del 15% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Corona Paraguarí · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Corona Parador Tres M (Ybycuí) · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Puma Comercial Obregón (Colonia Río Verde) · nueva ficha del 15% · vigente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "detalle": "Banco Interfisa · Corona Parador Carapeguá, Copetrol Parador Carapeguá · nueva ficha del 20% · vigente"
+    },
     {
       "fecha": "2026-12-20",
       "detalle": "Banco Familiar · Estaciones adheridas · condiciones revisadas"
