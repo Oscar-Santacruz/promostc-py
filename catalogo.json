@@ -1,7 +1,7 @@
 {
   "version": 1,
   "fecha": "2026-12-22",
-  "revision": 5,
+  "revision": 6,
   "promociones": [
     {
       "entidad": [
@@ -3594,9 +3594,217 @@
       "src": "https://www.fpj.com.py/images/1764085996.png",
       "sinMapa": true,
       "verificada": "2026-12-22"
+    },
+    {
+      "clave": "basa-enex-premium",
+      "tipo": "Banco",
+      "tope": null,
+      "per": "Mensual",
+      "desde": null,
+      "sinMapa": true,
+      "verificada": "2026-12-22",
+      "entidad": [
+        "Banco Basa"
+      ],
+      "emblemas": [
+        "Enex"
+      ],
+      "hasta": "2026-12-31",
+      "src": "https://bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/noviembre%202026/BASES%20Y%20CONDICIONES%20ENEX%202026.pdf",
+      "dias": [
+        "todos"
+      ],
+      "afin": [
+        "Mastercard Black",
+        "Visa Signature"
+      ],
+      "via": "En playa o por la app Mi Enex",
+      "pct": 25,
+      "pctTxt": "25%",
+      "limite": 2000000,
+      "nota": "Solo en las 32 estaciones del apartado 1 de las bases. Tope mensual de compra por cuenta de tarjeta entre ambos canales. Excluye empresariales, Gourmet y prepagas. No acumulable."
+    },
+    {
+      "clave": "basa-enex-miercoles",
+      "tipo": "Banco",
+      "tope": null,
+      "per": "Mensual",
+      "desde": null,
+      "sinMapa": true,
+      "verificada": "2026-12-22",
+      "entidad": [
+        "Banco Basa"
+      ],
+      "emblemas": [
+        "Enex"
+      ],
+      "hasta": "2026-12-31",
+      "src": "https://bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/noviembre%202026/BASES%20Y%20CONDICIONES%20ENEX%202026.pdf",
+      "dias": [
+        "mi"
+      ],
+      "afin": [
+        "Visa Clásica",
+        "Visa Oro",
+        "Mastercard Clásica",
+        "Basa Mastercard Oro",
+        "Afinidad Farmacenter",
+        "Afinidad Club Libertad"
+      ],
+      "via": "Solo app Mi Enex",
+      "pct": 20,
+      "pctTxt": "20%",
+      "limite": 800000,
+      "nota": "Solo en las estaciones del apartado 2 de las bases, con las tarjetas de crédito indicadas. Tope mensual de compra por cuenta. Excluye Visa Signature, Mastercard Black, empresariales, Gourmet y prepagas. No acumulable."
+    },
+    {
+      "clave": "basa-enex-b-app",
+      "tipo": "Banco",
+      "tope": null,
+      "per": "Mensual",
+      "desde": null,
+      "sinMapa": true,
+      "verificada": "2026-12-22",
+      "entidad": [
+        "Banco Basa"
+      ],
+      "emblemas": [
+        "Enex"
+      ],
+      "hasta": "2026-12-31",
+      "src": "https://enex.com.py/storage/media/2026/10/9423a2bf-d1ec-44e4-a3fa-07c70a792bf6.pdf",
+      "dias": [
+        "ver bases"
+      ],
+      "afin": [
+        "B! de crédito"
+      ],
+      "via": "B! en la app Mi Enex",
+      "pct": 20,
+      "pctTxt": "20% · día por confirmar",
+      "limite": 800000,
+      "pendiente": true,
+      "nota": "Enex indica miércoles en el anuncio y en la cláusula 1, pero la cláusula 2 menciona todos los días. Día pendiente de aclaración. El tope mensual es por tarjeta. Solo cuenta la parte de la carga abonada con la B! registrada en la app en estaciones del anexo A. Excluye saldo de billetera, POS y QR."
+    },
+    {
+      "clave": "atlas-estaciones-pos",
+      "tipo": "Banco",
+      "tope": null,
+      "per": "Mensual",
+      "desde": null,
+      "sinMapa": true,
+      "verificada": "2026-12-22",
+      "entidad": [
+        "Banco Atlas"
+      ],
+      "dias": [
+        "ma"
+      ],
+      "afin": [
+        "Visa Infinite",
+        "Visa Signature delSol",
+        "Mastercard Black",
+        "Clásica",
+        "Oro"
+      ],
+      "tiers": [
+        {
+          "t": "Visa Infinite, Visa Signature delSol y Mastercard Black",
+          "pct": 25,
+          "limite": 1000000,
+          "tope": null
+        },
+        {
+          "t": "Clásica y Oro",
+          "pct": 20,
+          "limite": 700000,
+          "tope": null
+        }
+      ],
+      "pct": 25,
+      "pctTxt": "20% o 25% · mínimo Gs. 200.000",
+      "limite": 1000000,
+      "hasta": "2026-12-29",
+      "src": "https://www.bancoatlas.com.py/web/beneficios",
+      "emblemas": [
+        "Copetrol",
+        "Energy",
+        "Petrosur"
+      ],
+      "via": "POS Infonet",
+      "pos": [
+        "Bancard"
+      ],
+      "nota": "Participan los locales de Copetrol y Energy del listado de Atlas y todas las estaciones Petrosur del país. Compra mínima de Gs. 200.000. Tope mensual de compra por cuenta compartido entre todas las estaciones y ambos canales. Solo crédito para consumo personal. Se excluyen prepagas, corporativas, Gourmet Card y Gift Card."
+    },
+    {
+      "clave": "atlas-petrobras-premmia",
+      "tipo": "Banco",
+      "tope": null,
+      "per": "Mensual",
+      "desde": null,
+      "sinMapa": true,
+      "verificada": "2026-12-22",
+      "entidad": [
+        "Banco Atlas"
+      ],
+      "dias": [
+        "ma"
+      ],
+      "afin": [
+        "Visa Infinite",
+        "Visa Signature delSol",
+        "Mastercard Black",
+        "Clásica",
+        "Oro"
+      ],
+      "tiers": [
+        {
+          "t": "Visa Infinite, Visa Signature delSol y Mastercard Black",
+          "pct": 25,
+          "limite": 1000000,
+          "tope": null
+        },
+        {
+          "t": "Clásica y Oro",
+          "pct": 20,
+          "limite": 700000,
+          "tope": null
+        }
+      ],
+      "pct": 25,
+      "pctTxt": "20% o 25% · mínimo Gs. 200.000",
+      "limite": 1000000,
+      "hasta": "2026-12-29",
+      "src": "https://www.bancoatlas.com.py/web/beneficios",
+      "emblemas": [
+        "Petrobras"
+      ],
+      "via": "Solo app Petrobras Premmia",
+      "nota": "Solo en las estaciones adheridas que figuran en Premmia. Compra mínima de Gs. 200.000. Tope mensual de compra por cuenta compartido entre todas las estaciones y ambos canales. Solo crédito para consumo personal. Se excluyen prepagas, corporativas, Gourmet Card y Gift Card."
     }
   ],
   "cambios": [
+    {
+      "fecha": "2026-12-22",
+      "detalle": "Banco Basa · Enex · En playa o por la app Mi Enex · nueva ficha del 25% · vigente"
+    },
+    {
+      "fecha": "2026-12-22",
+      "detalle": "Banco Basa · Enex · Solo app Mi Enex · nueva ficha del 20% · vigente"
+    },
+    {
+      "fecha": "2026-12-22",
+      "detalle": "Banco Basa · Enex · B! en la app Mi Enex · nueva ficha del 20% · verificar"
+    },
+    {
+      "fecha": "2026-12-22",
+      "detalle": "Banco Atlas · Copetrol, Energy, Petrosur · POS Infonet · nueva ficha del 25% · vigente"
+    },
+    {
+      "fecha": "2026-12-22",
+      "detalle": "Banco Atlas · Petrobras · Solo app Petrobras Premmia · nueva ficha del 25% · vigente"
+    },
     {
       "fecha": "2026-12-22",
       "detalle": "Banco Familiar · Copetrol GMG (Caaguazú) · compra máxima en Gs. 500.000, vigencia hasta 29/12/2026, cambio de condiciones"
