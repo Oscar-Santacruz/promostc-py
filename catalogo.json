@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fecha": "2026-12-23",
-  "revision": 7,
+  "fecha": "2026-12-26",
+  "revision": 8,
   "promociones": [
     {
       "entidad": [
@@ -30,7 +30,7 @@
       "nota": "Todos los miércoles de octubre.",
       "src": "https://www.cooperativaypacarai.com.py/noticias/miercoles-de-combustible-167",
       "clave": "py-01",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -73,8 +73,10 @@
       "nota": "Solo combustible en los 110 locales del anexo de Energy. Límite mensual de compra de Gs. 300.000 por cuenta. Reintegro máximo de Gs. 60.000 con QR o Gs. 30.000 con tarjeta física. Excluye tiendas y servicios complementarios.",
       "src": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1791460732.pdf",
       "clave": "py-02",
-      "verificada": "2026-12-23",
-      "sinMapa": true
+      "verificada": "2026-12-26",
+      "sinMapa": true,
+      "ultimoDia": "2026-12-30",
+      "diaTexto": "Miércoles"
     },
     {
       "entidad": [
@@ -103,7 +105,7 @@
       "nota": "Versión anterior, todos los días.",
       "src": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1784217351.pdf",
       "clave": "py-03",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -183,7 +185,7 @@
       "src": "https://pinoza.coop.py/",
       "clave": "py-06",
       "pendiente": true,
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -252,7 +254,7 @@
       "src": "https://www.cmcp.org.py/tarjetas",
       "clave": "py-08",
       "finMes": false,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pendiente": true
     },
     {
@@ -281,7 +283,7 @@
       "src": "https://www.cmcp.org.py/tarjetas",
       "clave": "py-09",
       "finMes": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "sinMapa": true
     },
     {
@@ -573,7 +575,7 @@
       "nota": "Crédito Visa BNF en estaciones adheridas por POS Bancard. Límite de compra compartido entre emblemas.",
       "src": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Estaciones_de_Servicio_2026_nov_9acd6a57ed.pdf",
       "clave": "py-22",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -618,7 +620,9 @@
       "nota": "Los topes son de compra por mes y por cliente (titular y adicional comparten). Solo crédito por POS de Bancard; sin prepagas. No aplica a Personal Bank.",
       "src": "https://www.itau.com.py/beneficios2/Detalle?b=16914&c=31291",
       "clave": "py-23",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-28",
+      "diaTexto": "Lunes"
     },
     {
       "entidad": [
@@ -653,7 +657,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-combustible",
       "clave": "py-24",
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pos": [
         "Bancard"
       ]
@@ -688,9 +692,11 @@
       "nota": "Solo naftas en estaciones Puma adheridas. El máximo publicado es de Gs. 120.000 de reintegro por mes y tarjeta. No se especifica un tope de compra independiente. No acumulable. Excluye Gourmet, prepagas y empresariales. ARP queda sin confirmar porque figura tanto en la lista de tarjetas como en las exclusiones.",
       "src": "https://www.puma-energy.com.py/Bases%20y%20condiciones%20Bancop%2015%20107.pdf",
       "clave": "py-25",
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "via": "Naftas · POS Infonet",
-      "sinMapa": true
+      "sinMapa": true,
+      "ultimoDia": "2026-12-28",
+      "diaTexto": "Lunes"
     },
     {
       "entidad": [
@@ -724,7 +730,9 @@
       "src": "https://www.bancop.com.py/promociones/ecop-colonias-unidas",
       "clave": "py-26",
       "sinMapa": true,
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-30",
+      "diaTexto": "Miércoles"
     },
     {
       "entidad": [
@@ -772,7 +780,9 @@
       "nota": "El máximo mensual de Gs. 200.000 por cuenta se calcula aplicando el porcentaje al límite de compra de cada tarjeta. Solo combustible en Shell del Grupo MAO por Infonet. No acumulable. Excluye prepagas.",
       "src": "https://fic.com.py/promociones/promo-martes-combustibles/",
       "clave": "py-27",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-29",
+      "diaTexto": "Martes"
     },
     {
       "entidad": [
@@ -828,7 +838,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -861,7 +871,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -892,7 +902,7 @@
       "nota": "Solo desde la app Petrosur en estaciones adheridas. El beneficio no aplica al pagar por POS.",
       "src": "https://www.beneficiosbancognb.com.py/imagenes/5122_bases-y-condiciones-petrosur-002-.pdf",
       "clave": "py-31",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -923,7 +933,7 @@
       "nota": "Excluye el diésel Euro 5 (diésel común). Pago exclusivo desde Premmia en estaciones adheridas. Titular y adicionales comparten el límite de compra semanal.",
       "src": "https://www.beneficiosbancognb.com.py/imagenes/4261_bases-y-condiciones-petrobras-oct.pdf",
       "clave": "py-32",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -976,7 +986,7 @@
       "nota": "Solo estaciones adheridas del anexo de Copetrol. Límite de compra mensual por cuenta compartido entre titular y adicionales. Se excluyen Empresarial, Cortesía y Gourmet Card.",
       "src": "https://api.solar.com.py/documents/584/Copetrol_S.A_Bases_y_condiciones_2026_V06.docx.pdf",
       "clave": "py-33",
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "sinMapa": true
     },
     {
@@ -1027,7 +1037,9 @@
       "nota": "Todos los sábados y solo pagando desde la app Mi Enex con la tarjeta Zeta registrada. No vale por POS ni QR. 33 estaciones Enex habilitadas.",
       "src": "https://www.zbanco.com.py/uploads/7a92b66f-9c9d-4d2f-96ff-a2ba148123aa.pdf",
       "clave": "py-34",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-26",
+      "diaTexto": "Sábados"
     },
     {
       "entidad": [
@@ -1071,7 +1083,7 @@
       "nota": "El beneficio no aplica en la app de la estación. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-35",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1115,7 +1127,9 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-36",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-25",
+      "diaTexto": "Viernes"
     },
     {
       "entidad": [
@@ -1159,7 +1173,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-37",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1196,7 +1210,7 @@
       "nota": "El beneficio no aplica en la app de la estación. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-38",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1233,7 +1247,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-39",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1270,7 +1284,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-40",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1307,7 +1321,7 @@
       "nota": "El beneficio no aplica en la app de la estación. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-41",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1344,7 +1358,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-42",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1417,7 +1431,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-44",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1454,7 +1468,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-45",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1491,7 +1505,7 @@
       "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-46",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -1528,7 +1542,7 @@
       "nota": "Participan Bella Vista, Encarnación, Capitán Miranda, Alto Vera, Hohenau y Obligado. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-47",
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "sinMapa": true
     },
     {
@@ -1566,7 +1580,7 @@
       "nota": "Solo Radio Curuguaty, Ruta PY13 casi Gaspar Rodríguez de Francia. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-48",
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "reducto-petrosur",
@@ -1593,7 +1607,7 @@
       "nota": "Descuento directo en combustible. La publicación no precisa tope ni vigencia.",
       "src": "https://coopreducto.coop.py/convenios/",
       "pendiente": true,
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "laguna-sati-petrosur",
@@ -1620,7 +1634,7 @@
       "nota": "Descuento directo en combustible. La publicación no precisa tope ni vigencia.",
       "src": "https://www.lagunasati.coop.py/tarjeta-cabal/",
       "pendiente": true,
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "coomecipar-petrosur-pos",
@@ -1650,7 +1664,7 @@
         "Bancard"
       ],
       "via": "Tarjeta física",
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "sinMapa": true
     },
     {
@@ -1678,7 +1692,7 @@
       "nota": "El 5% de descuento en la app se aplica por separado del 15% de reintegro en el extracto. El límite de compra no indica período. La última carga habilitada es el martes 28/12/2027, anterior a ambas fechas de cierre publicadas.",
       "src": "https://www.coomecipar.coop.py/bases-y-condiciones/337",
       "via": "App Petrosur",
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "ultimoDia": "2027-12-28",
       "diaTexto": "Martes"
     },
@@ -1709,7 +1723,9 @@
       "src": "https://coopexsanjo.org.py/wp-content/uploads/bases-y-condiciones-Nov.-Dic.-2026.pdf",
       "finMes": true,
       "sinMapa": true,
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-28",
+      "diaTexto": "Lunes"
     },
     {
       "clave": "itau-personal-shell",
@@ -1739,7 +1755,9 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-30",
+      "diaTexto": "Miércoles"
     },
     {
       "clave": "familiar-hn",
@@ -1771,7 +1789,7 @@
       "hasta": "2026-12-29",
       "nota": "La ficha anuncia cierre el 28/12 y las bases el martes 29/12. Pendiente de aclaración. Solo ocho locales en Concepción, Ypané, Horqueta y Vallemi por POS Infonet. El límite mensual por tarjeta se comparte entre estaciones adheridas. Excluye Gourmet y Móvil Cards.",
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-hn-petroleos-bases-y-condiciones",
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "sinMapa": true,
       "pendiente": true,
       "tiers": [
@@ -1823,7 +1841,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "bancop-chortitzer",
@@ -1856,7 +1874,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "bancop-ccu-petrobras",
@@ -1889,7 +1907,9 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-30",
+      "diaTexto": "Miércoles"
     },
     {
       "clave": "bancop-shell-laso",
@@ -1957,7 +1977,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-unfi",
@@ -1991,7 +2011,9 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-25",
+      "diaTexto": "Viernes"
     },
     {
       "clave": "interfisa-capiibary",
@@ -2025,7 +2047,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-santarosa",
@@ -2059,7 +2081,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-sanroque",
@@ -2094,7 +2116,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-liberacion",
@@ -2128,7 +2150,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-alces",
@@ -2163,7 +2185,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-sanlorenzo",
@@ -2197,7 +2219,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-laso",
@@ -2231,7 +2253,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "sudameris-ecop",
@@ -2263,7 +2285,7 @@
       "ultimoDia": "2026-12-03",
       "nota": "Locales CCU adheridos. Pago por POS Infonet. Límite mensual por cuenta.",
       "src": "https://www.sudameris.com.py/descargas/documentos/6ae399c59b50c909326678/B%26C-estacionesCCU-ECOP-06.07.26.pdf",
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "sinMapa": true
     },
     {
@@ -2296,7 +2318,7 @@
       "ultimoDia": "2026-12-07",
       "nota": "Límite por cuenta y mes. Las bases especifican el canal de pago Sudameris y la red Infonet.",
       "src": "https://www.sudameris.com.py/descargas/documentos/6ae3999250906043756303/B%26C-ENEX-APPMIENEX-JULIO26v2.pdf",
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "sinMapa": true,
       "tiers": [
         {
@@ -2343,7 +2365,7 @@
       "ultimoDia": "2026-12-15",
       "nota": "El límite mensual por cuenta se comparte entre las estaciones adheridas y la app Vamos.",
       "src": "https://www.sudameris.com.py/descargas/documentos/6ae3994e556dd654412354/B%26C-COPETROL-JULIO26v2.pdf",
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "sinMapa": true
     },
     {
@@ -2393,7 +2415,9 @@
       "nota": "Solo en los locales Puma del listado oficial. Límite mensual por cuenta compartido con adicionales. No acumulable. Excluye prepagas, Gourmet, Bancard Check y empresariales.",
       "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PUMA%20ENERGY.pdf",
       "sinMapa": true,
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-30",
+      "diaTexto": "Miércoles"
     },
     {
       "clave": "interfisa-baldone",
@@ -2427,7 +2451,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "tiers": [
         {
           "t": "Classic y Gold",
@@ -2477,7 +2501,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-karol",
@@ -2514,7 +2538,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-redondo",
@@ -2548,7 +2572,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-arpe",
@@ -2582,7 +2606,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-mbokaja",
@@ -2616,7 +2640,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-la-curva",
@@ -2650,7 +2674,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-acahay",
@@ -2684,7 +2708,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-santani",
@@ -2718,7 +2742,9 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-25",
+      "diaTexto": "Viernes"
     },
     {
       "clave": "interfisa-castellano",
@@ -2752,7 +2778,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-tega-oil",
@@ -2786,7 +2812,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-petrosur-santa-rosa",
@@ -2820,7 +2846,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "tiers": [
         {
           "t": "Classic y Gold",
@@ -2868,7 +2894,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-petronor",
@@ -2902,7 +2928,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "tiers": [
         {
           "t": "Classic y Gold",
@@ -2950,7 +2976,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-petropar-pjc",
@@ -2984,7 +3010,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "tiers": [
         {
           "t": "Classic y Gold",
@@ -3032,7 +3058,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-corona-tres-m",
@@ -3066,7 +3092,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-obregon",
@@ -3100,7 +3126,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "clave": "interfisa-parador-carapegua",
@@ -3135,7 +3161,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26"
     },
     {
       "entidad": [
@@ -3170,7 +3196,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-combustible",
       "clave": "familiar-campo9",
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pos": [
         "Bancard"
       ]
@@ -3208,7 +3234,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-combustible",
       "clave": "familiar-santani",
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pos": [
         "Bancard"
       ]
@@ -3247,7 +3273,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-combustible",
       "clave": "familiar-guaira",
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pos": [
         "Bancard"
       ]
@@ -3283,7 +3309,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-copetrol-bases-y-condiciones",
       "clave": "familiar-copetrol",
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pos": [
         "Bancard"
       ],
@@ -3334,7 +3360,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-enex-horqueta-bases-y-condiciones",
       "clave": "familiar-enex-horqueta",
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pos": [
         "Bancard"
       ],
@@ -3385,7 +3411,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-cooperativa-colonias-unidas-bases-y-condiciones",
       "clave": "familiar-ccu",
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pos": [
         "Bancard"
       ]
@@ -3423,7 +3449,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-petromax-kokue-poty-bases-y-condiciones",
       "clave": "familiar-kokue-poty",
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pos": [
         "Bancard"
       ]
@@ -3459,7 +3485,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-petropar-capitan-miranda-bases-y-condiciones",
       "clave": "familiar-capitan-miranda",
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "pos": [
         "Bancard"
       ],
@@ -3509,7 +3535,9 @@
       "nota": "Solo estaciones enumeradas en las bases. Crédito por POS Bancard. Tope mensual por rubro y cuenta de tarjeta. Excluye empresariales, Agro y La Rural. No acumulable.",
       "src": "https://www.fpj.com.py/files/bases%20y%20cond%20petrochaco.pdf",
       "sinMapa": true,
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-30",
+      "diaTexto": "Miércoles"
     },
     {
       "clave": "pj-petrosur",
@@ -3555,7 +3583,9 @@
       "nota": "Excluye compras desde la app de Petrosur. Crédito por POS Bancard. Tope mensual por rubro y cuenta de tarjeta. Excluye empresariales, Agro y La Rural. No acumulable.",
       "src": "https://www.fpj.com.py/images/1763757723.png",
       "sinMapa": true,
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-30",
+      "diaTexto": "Miércoles"
     },
     {
       "clave": "pj-compasa-concepcion",
@@ -3601,7 +3631,9 @@
       "nota": "Solo Compasa Concepción. Crédito por POS Bancard. Tope mensual por rubro y cuenta de tarjeta. Excluye empresariales, Agro y La Rural. No acumulable.",
       "src": "https://www.fpj.com.py/images/1764085996.png",
       "sinMapa": true,
-      "verificada": "2026-12-23"
+      "verificada": "2026-12-26",
+      "ultimoDia": "2026-12-30",
+      "diaTexto": "Miércoles"
     },
     {
       "clave": "basa-enex-premium",
@@ -3610,7 +3642,7 @@
       "per": "Mensual",
       "desde": null,
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "entidad": [
         "Banco Basa"
       ],
@@ -3639,7 +3671,7 @@
       "per": "Mensual",
       "desde": null,
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "entidad": [
         "Banco Basa"
       ],
@@ -3663,7 +3695,9 @@
       "pct": 20,
       "pctTxt": "20%",
       "limite": 800000,
-      "nota": "Solo en las estaciones del apartado 2 de las bases, con las tarjetas de crédito indicadas. Tope mensual de compra por cuenta. Excluye Visa Signature, Mastercard Black, empresariales, Gourmet y prepagas. No acumulable."
+      "nota": "Solo en las estaciones del apartado 2 de las bases, con las tarjetas de crédito indicadas. Tope mensual de compra por cuenta. Excluye Visa Signature, Mastercard Black, empresariales, Gourmet y prepagas. No acumulable.",
+      "ultimoDia": "2026-12-30",
+      "diaTexto": "Miércoles"
     },
     {
       "clave": "basa-enex-b-app",
@@ -3672,7 +3706,7 @@
       "per": "Mensual",
       "desde": null,
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "entidad": [
         "Banco Basa"
       ],
@@ -3701,7 +3735,7 @@
       "per": "Mensual",
       "desde": null,
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "entidad": [
         "Banco Atlas"
       ],
@@ -3752,7 +3786,7 @@
       "per": "Mensual",
       "desde": null,
       "sinMapa": true,
-      "verificada": "2026-12-23",
+      "verificada": "2026-12-26",
       "entidad": [
         "Banco Atlas"
       ],
@@ -3790,9 +3824,170 @@
       ],
       "via": "Solo app Petrobras Premmia",
       "nota": "Solo en las estaciones adheridas que figuran en Premmia. Compra mínima de Gs. 200.000. Tope mensual de compra por cuenta compartido entre todas las estaciones y ambos canales. Solo crédito para consumo personal. Se excluyen prepagas, corporativas, Gourmet Card y Gift Card."
+    },
+    {
+      "clave": "atlas-copetrol-verano",
+      "tipo": "Banco",
+      "entidad": [
+        "Banco Atlas"
+      ],
+      "emblemas": [
+        "Copetrol"
+      ],
+      "via": "Verano · solo San Bernardino y Encarnación",
+      "dias": [
+        "sa",
+        "do"
+      ],
+      "afin": [
+        "Visa Infinite",
+        "Mastercard Black",
+        "Visa Signature",
+        "Visa Oro",
+        "Visa Clásica"
+      ],
+      "tiers": [
+        {
+          "t": "Visa Infinite",
+          "pct": 25,
+          "limite": 1000000,
+          "tope": null
+        },
+        {
+          "t": "Mastercard Black y Visa Signature",
+          "pct": 25,
+          "limite": 800000,
+          "tope": null
+        },
+        {
+          "t": "Visa Oro y Visa Clásica",
+          "pct": 20,
+          "limite": 500000,
+          "tope": null
+        }
+      ],
+      "pct": 25,
+      "pctTxt": "20% o 25% · mínimo Gs. 200.000",
+      "limite": 1000000,
+      "tope": null,
+      "per": "—",
+      "desde": "2026-12-05",
+      "hasta": "2027-02-14",
+      "sinMapa": true,
+      "nota": "Solo seis estaciones Copetrol. En San Bernardino, Guillermo Nauman km 45,5 y Guillermo Nauman con Mainumby. En Encarnación, Ruta 1 con Av. Bernardino Caballero km 374, Av. Irrazábal con Curupayty, Av. Matiauda con Calle 5 y Av. San Roque González con Av. San Blas. Compra mínima de Gs. 200.000. Tope de compra acumulado por cuenta de tarjeta, sin período de renovación especificado. Solo crédito para consumo personal. Excluye prepagas, corporativas, Gourmet Card y Gift Card.",
+      "src": "https://www.bancoatlas.com.py/web/beneficios",
+      "verificada": "2026-12-26"
+    },
+    {
+      "clave": "lambare-petrosur-cabal",
+      "entidad": [
+        "Cooperativa Lambaré"
+      ],
+      "tipo": "Cooperativa",
+      "emblemas": [
+        "Petrosur"
+      ],
+      "dias": [
+        "todos"
+      ],
+      "afin": [
+        "Cabal crédito"
+      ],
+      "pct": 5,
+      "pctTxt": "5% · vigencia por confirmar",
+      "limite": 500000,
+      "tope": null,
+      "per": "Diaria",
+      "desde": null,
+      "hasta": null,
+      "nota": "Solo combustible en estaciones adheridas. El anuncio fija un límite diario de compra por cuenta. Las bases de abril de 2023 prevén renovación automática salvo aviso. No se confirmó la vigencia actual. Se excluyen productos en promoción y ofertas especiales.",
+      "src": "https://www.lambare.coop.py/descuentos-en-petrosur-i41",
+      "pendiente": true,
+      "sinMapa": true,
+      "verificada": "2026-12-26"
     }
   ],
   "cambios": [
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Cooperativa Universitaria · Energy · QR en Universitaria 24 Horas o tarjeta física · última carga 30/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Itaú · Shell · última carga 28/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Bancop · Puma Energy · Naftas · POS Infonet · última carga 28/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Bancop · Ecop (Colonias Unidas), Esso (Coop. Colonias Unidas) · última carga 30/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Financiera FIC · Shell (Grupo MAO) · última carga 29/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Banco GNB · Petrosur · Solo app Petrosur · vencida"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Zeta Banco · Enex · App Mi Enex · última carga 26/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Banco Continental · Copetrol · última carga 25/12/2026, cambio de condiciones, vencida"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Coopexsanjo · Estaciones adheridas · última carga 28/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Itaú · Shell · última carga 30/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Bancop · Petrobras (Colonias Unidas) · última carga 30/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Banco Interfisa · Petropar UNFI (Villarrica) · última carga 25/12/2026, cambio de condiciones, vencida"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Banco Interfisa · Puma Energy · POS o VPOS Infonet · última carga 30/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Banco Interfisa · Copetrol Santaní (San Estanislao) · última carga 25/12/2026, cambio de condiciones, vencida"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "PJ Financiera (Paraguayo Japonesa) · Petrochaco · última carga 30/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "PJ Financiera (Paraguayo Japonesa) · Petrosur · última carga 30/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "PJ Financiera (Paraguayo Japonesa) · Compasa (Concepción) · última carga 30/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Banco Basa · Enex · Solo app Mi Enex · última carga 30/12/2026, cambio de condiciones"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Banco Atlas · Copetrol · Verano · solo San Bernardino y Encarnación · nueva ficha del 25% · vigente"
+    },
+    {
+      "fecha": "2026-12-26",
+      "detalle": "Cooperativa Lambaré · Petrosur · nueva ficha del 5% · verificar"
+    },
     {
       "fecha": "2026-12-23",
       "detalle": "Cooperativa Universitaria · Energy · QR en Universitaria 24 Horas o tarjeta física · cambio de condiciones"
