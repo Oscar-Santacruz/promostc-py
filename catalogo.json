@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fecha": "2027-01-01",
-  "revision": 14,
+  "fecha": "2027-01-02",
+  "revision": 15,
   "promociones": [
     {
       "entidad": [
@@ -30,7 +30,7 @@
       "nota": "Miércoles de octubre de 2026. Las bases no especifican el período del límite de compra.",
       "src": "https://www.cy.coop.py/index.php/noticias/miercoles-de-combustible-167",
       "clave": "py-01",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -73,7 +73,7 @@
       "nota": "Solo combustible en las 110 estaciones del anexo. Incluye Energy Ñemby (Dionisio Comet y Padre Pérez), Energy Pratt Gill (Av. Pratt Gill y 24 de Junio) y Energy UNA (Mcal. Estigarribia y Salvador Dalí). Límite de compra de Gs. 300.000 por cuenta y mes. Reintegro máximo de Gs. 60.000 con QR desde la app Universitaria o Gs. 30.000 con tarjeta física. Excluye tiendas y servicios complementarios.",
       "src": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1791460732.pdf",
       "clave": "py-02",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "sinMapa": true,
       "ultimoDia": "2026-12-30",
       "diaTexto": "Miércoles"
@@ -105,7 +105,7 @@
       "nota": "Versión anterior, todos los días.",
       "src": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1784217351.pdf",
       "clave": "py-03",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -185,7 +185,7 @@
       "src": "https://pinoza.coop.py/",
       "clave": "py-06",
       "pendiente": true,
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -254,7 +254,7 @@
       "src": "https://www.cmcp.org.py/tarjetas",
       "clave": "py-08",
       "finMes": false,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pendiente": true
     },
     {
@@ -283,7 +283,7 @@
       "src": "https://www.cmcp.org.py/tarjetas",
       "clave": "py-09",
       "finMes": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "sinMapa": true
     },
     {
@@ -582,7 +582,7 @@
       "nota": "Crédito Visa BNF en estaciones adheridas por POS Bancard. Límite de compra compartido entre emblemas.",
       "src": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Estaciones_de_Servicio_2026_nov_9acd6a57ed.pdf",
       "clave": "py-22",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -669,7 +669,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-combustible",
       "clave": "py-24",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pos": [
         "Bancard"
       ],
@@ -706,7 +706,7 @@
       "nota": "Solo naftas en estaciones Puma adheridas. El máximo publicado es de Gs. 120.000 de reintegro por mes y tarjeta. No se especifica un tope de compra independiente. No acumulable. Excluye Gourmet, prepagas y empresariales. ARP queda sin confirmar porque figura tanto en la lista de tarjetas como en las exclusiones.",
       "src": "https://www.puma-energy.com.py/Bases%20y%20condiciones%20Bancop%2015%20107.pdf",
       "clave": "py-25",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "via": "Naftas · POS Infonet",
       "sinMapa": true,
       "ultimoDia": "2026-12-28",
@@ -744,7 +744,7 @@
       "src": "https://www.bancop.com.py/promociones/ecop-colonias-unidas",
       "clave": "py-26",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2026-12-30",
       "diaTexto": "Miércoles"
     },
@@ -794,7 +794,7 @@
       "nota": "Solo combustible en estaciones Shell del Grupo MAO incluidas en las bases, por la red Infonet. En Ñemby participa Acceso Sur y Eladio Martínez. El punto de María Concepción Leyes de Chávez y Artigas es solo tienda. El límite mensual de compra es por cuenta de tarjeta. Excluye prepagas y no se acumula con otros beneficios.",
       "src": "https://fic.com.py/promociones/promo-martes-combustibles/",
       "clave": "py-27",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2026-12-29",
       "diaTexto": "Martes"
     },
@@ -856,7 +856,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -889,7 +889,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -920,7 +920,7 @@
       "nota": "Solo desde la app Petrosur en estaciones adheridas. El beneficio no aplica al pagar por POS.",
       "src": "https://www.beneficiosbancognb.com.py/imagenes/5122_bases-y-condiciones-petrosur-002-.pdf",
       "clave": "py-31",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -951,7 +951,7 @@
       "nota": "Solo con las Mastercard de crédito GNB indicadas, desde Premmia por Bancard. Titular y adicionales comparten el límite semanal de compra de Gs. 500.000 por cuenta. Petrobras confirma un reintegro máximo de Gs. 100.000 por miércoles. En Ñemby figuran Amigo Ñemby (Acceso Sur y Calle 2) y Ñemby km 6 (Acceso Sur). Excluye diésel Euro 5 (común), compras web y pagos por terceros. No acumulable.",
       "src": "https://www.beneficiosbancognb.com.py/imagenes/4261_bases-y-condiciones-petrobras-oct.pdf",
       "clave": "py-32",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1004,7 +1004,7 @@
       "nota": "Solo en las 69 estaciones Copetrol del anexo 2027. En Ñemby figuran Acceso Sur 2575 casi María Auxiliadora, Manuel Ortiz Guerrero y Sierra Leona, y Ruta 1 y Eduardo Vasconcellos. San Lorenzo Group, en Av. San Roque González casi Av. San Blas, figura en Encarnación. Pago por POS Infonet de Bancard o app Copetrol. Titular y adicionales comparten el límite mensual de compra por cuenta. Excluye Empresarial, Cortesía y Gourmet Card.",
       "src": "https://api.solar.com.py/documents/594/Copetrol_S.A_Bases_y_condiciones_2027_V01.docx.pdf",
       "clave": "py-33",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "sinMapa": true,
       "pendiente": false,
       "antigua": false,
@@ -1015,7 +1015,7 @@
       "entidad": [
         "Zeta Banco"
       ],
-      "via": "App Mi Enex",
+      "via": "Mi Enex, POS y QR de Infonet",
       "tipo": "Banco",
       "emblemas": [
         "Enex"
@@ -1027,7 +1027,9 @@
         "Visa Signature",
         "Mastercard Black",
         "Visa Oro",
-        "Visa Clásica"
+        "Mastercard Oro",
+        "Visa Clásica",
+        "Mastercard Clásica"
       ],
       "tiers": [
         {
@@ -1037,13 +1039,13 @@
           "tope": 200000
         },
         {
-          "t": "Visa Oro",
+          "t": "Visa y Mastercard Oro",
           "pct": 20,
           "limite": 500000,
           "tope": 100000
         },
         {
-          "t": "Visa Clásica",
+          "t": "Visa y Mastercard Clásica",
           "pct": 20,
           "limite": 250000,
           "tope": 50000
@@ -1054,14 +1056,20 @@
       "limite": 1000000,
       "tope": 200000,
       "per": "Mensual",
-      "desde": "2026-10-03",
-      "hasta": "2026-12-31",
-      "nota": "Todos los sábados y solo pagando desde la app Mi Enex con la tarjeta Zeta registrada. No vale por POS ni QR. 33 estaciones Enex habilitadas.",
-      "src": "https://www.zbanco.com.py/uploads/7a92b66f-9c9d-4d2f-96ff-a2ba148123aa.pdf",
+      "desde": "2027-01-02",
+      "hasta": "2027-06-26",
+      "nota": "Solo combustible en las 28 estaciones Enex del anexo. En Ñemby participan Manuel Ortiz Guerrero y De la Victoria, y Caaguazú y Calle 8. El anexo no incluye Acceso Sur y Perpetuo Socorro. Las bases admiten Mi Enex, POS y QR y exigen procesamiento por la red Infonet de Bancard. Topes mensuales por cuenta de tarjeta, compartidos entre canales. Reintegro en el extracto. Excluye débito, Visa Empresarial, Agro, lubricantes y productos de tienda.",
+      "src": "https://www.zbanco.com.py/uploads/e3bdf738-2111-47ca-9d1e-acce4a412cc5.pdf",
       "clave": "py-34",
-      "verificada": "2027-01-01",
-      "ultimoDia": "2026-12-26",
-      "diaTexto": "Sábados"
+      "verificada": "2027-01-02",
+      "ultimoDia": "2027-06-26",
+      "diaTexto": "Sábados",
+      "pos": [
+        "Bancard"
+      ],
+      "pendiente": false,
+      "antigua": false,
+      "sinMapa": true
     },
     {
       "entidad": [
@@ -1102,10 +1110,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-09-10",
-      "nota": "En Ñemby, Club Continental incluye Acceso Sur casi 29 de Septiembre y Acceso Sur km 6. El beneficio no aplica en la app de la estación. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. En Ñemby participan Acceso Sur casi 29 de Septiembre y Acceso Sur km 6. Pago presencial en POS Dinelco. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye la app de la estación, pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-35",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1146,10 +1154,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-12-31",
-      "nota": "Solo Copetrol adheridas a Viernes de Combustibles. En Ñemby figuran Ruta 1 y Eduardo Vasconcellos, Manuel Ortiz Guerrero y Sierra Leona, y Acceso Sur y 29 de Septiembre. Límite semanal de compra por cuenta compartido entre todos los emblemas de la promoción. Pago presencial con tarjeta física o QR en POS Dinelco. Excluye la app de la estación, pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
+      "nota": "Solo estaciones adheridas. En Ñemby participan Ruta 1 y Eduardo Vasconcellos, Manuel Ortiz Guerrero y Sierra Leona, y Acceso Sur y 29 de Septiembre. Pago presencial en POS Dinelco con tarjeta física o QR. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye la app de la estación, pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-36",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2027-12-31",
       "diaTexto": "Viernes",
       "pendiente": false,
@@ -1194,10 +1202,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-03-12",
-      "nota": "En Ñemby, Club Continental incluye 1.º de Mayo y Tte. Rojas Silva. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. En Ñemby participa 1.º de Mayo y Tte. Rojas Silva. Pago presencial en POS Dinelco con tarjeta física o QR. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye la app de la estación, pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-37",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1231,10 +1239,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-11-19",
-      "nota": "En Ñemby, Club Continental incluye Manuel Ortiz Guerrero y Caaguazú, Pratt Gill y Bertoni, Acceso Sur y Acceso Sur esquina La Franconi. El beneficio no aplica en la app de la estación. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. En Ñemby participan Manuel Ortiz Guerrero y Caaguazú, Pratt Gill y Bertoni, Acceso Sur y Acceso Sur esquina La Franconi. Pago presencial en POS Dinelco. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye la app de la estación, pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-38",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1268,10 +1276,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-11-26",
-      "nota": "En Ñemby, Club Continental incluye Manuel Ortiz Guerrero y Rosa Mística, 1.º de Mayo y Félix Pérez Cardozo, y Tte. Fariña. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. En Ñemby participan Manuel Ortiz Guerrero y Rosa Mística, 1.º de Mayo y Félix Pérez Cardozo, y Tte. Fariña. Pago presencial en POS Dinelco. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-39",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1305,10 +1313,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-10-01",
-      "nota": "En Ñemby, Club Continental incluye Acceso Sur y Pratt Gill. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. En Ñemby participa Acceso Sur y Pratt Gill. Pago presencial en POS Dinelco. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-40",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1345,7 +1353,7 @@
       "nota": "Solo en estaciones adheridas. En Ñemby figura Acceso Sur km 17,5 entre Calle Zenteno y Fortín Toledo. Pago presencial por POS Dinelco. No aplica en la app del emblema ni en POS virtual. Límite semanal de compra por cuenta compartido entre estaciones adheridas. Excluye prepagas, Gourmet Card y Cabal. No acumulable. Factura a nombre del titular o adicional que paga.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-41",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1379,10 +1387,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-04-30",
-      "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. Consultá la lista de Puma Energy en Estaciones de Servicios de Club Continental. Pago presencial en POS Dinelco con tarjeta física o QR. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye la app de la estación, pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-42",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1453,10 +1461,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-04-09",
-      "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. Participan nueve puntos en Caaguazú (dos), Dr. Juan Manuel Frutos, Itá, Juan León Mallorquín, Limpio, San Estanislao, Tobatí y Villarrica. Pago presencial en POS Dinelco con tarjeta física o QR. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye la app de la estación, pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-44",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1490,10 +1498,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-04-23",
-      "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. En Central participa Acceso Sur, desvío a Ypané. También hay puntos en Amambay, Concepción, Independencia y Nueva México. Pago presencial en POS Dinelco con tarjeta física o QR. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-45",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1527,10 +1535,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-03-19",
-      "nota": "Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. El listado incluye Concepción, Horqueta, Liberación Norte, Loreto y Vallemí. Pago presencial en POS Dinelco con tarjeta física o QR. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye la app de la estación, pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-46",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -1564,10 +1572,10 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-08-06",
-      "nota": "Participan Bella Vista, Encarnación, Capitán Miranda, Alto Vera, Hohenau y Obligado. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Pago presencial en POS Dinelco. Consultá Estaciones de Servicios en Club Continental.",
+      "nota": "Solo estaciones adheridas. Participan Bella Vista (PY06 km 44), Encarnación (Boy Scout de Paraguay e Irrázabal), Capitán Miranda (PY06 km 12), Alto Vera (cruce Caronay), Hohenau (Tischler y Gral. Díaz) y Obligado (Fulgencio Yegros 7400). Pago presencial en POS Dinelco con tarjeta física o QR. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-47",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "sinMapa": true
     },
     {
@@ -1602,10 +1610,12 @@
       "per": "Semanal",
       "desde": null,
       "hasta": "2027-01-28",
-      "nota": "Solo Radio Curuguaty, Ruta PY13 casi Gaspar Rodríguez de Francia. La ficha Petropar - Curuguaty habilita los viernes hasta el 28/01/2027. Límite de compra semanal por cuenta compartido entre estaciones adheridas. Tarjeta física o QR presencial en POS Dinelco. Excluye pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
+      "nota": "Solo Radio Curuguaty, ruta PY13 casi Gaspar Rodríguez de Francia. Pago presencial en POS Dinelco con tarjeta física o QR. Factura a nombre del titular o adicional que paga. Solo uso personal. El límite semanal de compra por cuenta se comparte entre todos los emblemas de Viernes de Combustibles. Excluye pagos en línea, prepagas, Gourmet Card y Cabal. No acumulable.",
       "src": "https://www.bancontinental.com.py/#/club-continental/comercios",
       "clave": "py-48",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02",
+      "ultimoDia": "2027-01-22",
+      "diaTexto": "Viernes"
     },
     {
       "clave": "reducto-petrosur",
@@ -1632,7 +1642,7 @@
       "nota": "Descuento directo en combustible. La publicación no precisa tope ni vigencia.",
       "src": "https://coopreducto.coop.py/convenios/",
       "pendiente": true,
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "laguna-sati-petrosur",
@@ -1659,7 +1669,7 @@
       "nota": "Descuento directo en combustible. La publicación no precisa tope ni vigencia.",
       "src": "https://www.lagunasati.coop.py/tarjeta-cabal/",
       "pendiente": true,
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "coomecipar-petrosur-pos",
@@ -1691,7 +1701,7 @@
         "Bancard"
       ],
       "via": "Tarjeta física",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "sinMapa": true,
       "ultimoDia": "2027-12-28",
       "diaTexto": "Martes"
@@ -1721,7 +1731,7 @@
       "nota": "El 5% de descuento en la app se aplica por separado del 15% de reintegro en el extracto. El límite de compra no indica período. La última carga habilitada es el martes 28/12/2027, anterior a ambas fechas de cierre publicadas.",
       "src": "https://www.coomecipar.coop.py/bases-y-condiciones/337",
       "via": "App Petrosur",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2027-12-28",
       "diaTexto": "Martes"
     },
@@ -1752,7 +1762,7 @@
       "src": "https://coopexsanjo.org.py/wp-content/uploads/bases-y-condiciones-Nov.-Dic.-2026.pdf",
       "finMes": true,
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2026-12-28",
       "diaTexto": "Lunes"
     },
@@ -1819,7 +1829,7 @@
       "hasta": "2027-06-29",
       "nota": "Solo en HN Petróleos de Concepción (Teniente Semidei, Gral. Bernardino Caballero km 18, Juan Queirolo Candia, Av. Agustín Fernando de Pinedo y Juana de Alonso esq. Asunción), Ypané (ruta Villeta), Horqueta (Virgen del Rosario entre Vicente Ignacio e Iturbe) y Vallemi (Capitao José Bozzano). Límite de compra mensual por tarjeta compartido entre las estaciones adheridas. Pago por POS Infonet de Bancard. Excluye Gourmet y Móvil Cards.",
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-hn-petroleos-bases-y-condiciones",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "sinMapa": true,
       "pendiente": false,
       "tiers": [
@@ -1873,7 +1883,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "bancop-chortitzer",
@@ -1906,7 +1916,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "bancop-ccu-petrobras",
@@ -1939,7 +1949,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2026-12-30",
       "diaTexto": "Miércoles"
     },
@@ -2011,7 +2021,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-unfi",
@@ -2045,7 +2055,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2026-12-25",
       "diaTexto": "Viernes"
     },
@@ -2075,13 +2085,15 @@
       "per": "Mensual",
       "desde": "2026-03-16",
       "hasta": "2027-02-20",
-      "nota": "Solo locales de las bases. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
+      "nota": "Solo Petropar Capiibary, ruta PY10 Las Residentas y 3 de Noviembre. Límite mensual por cuenta, adicionales incluidos. Crédito por POS Infonet. Excluye prepagas, Gourmet, Bancard Check y empresariales. No acumulable.",
       "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PETROPAR%20CAPIIBARY.pdf",
       "sinMapa": true,
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02",
+      "ultimoDia": "2027-02-15",
+      "diaTexto": "Lunes"
     },
     {
       "clave": "interfisa-santarosa",
@@ -2115,7 +2127,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-sanroque",
@@ -2150,7 +2162,9 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02",
+      "ultimoDia": "2027-02-25",
+      "diaTexto": "Jueves"
     },
     {
       "clave": "interfisa-liberacion",
@@ -2184,7 +2198,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-alces",
@@ -2219,7 +2233,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-sanlorenzo",
@@ -2253,7 +2267,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-laso",
@@ -2287,7 +2301,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "sudameris-ecop",
@@ -2352,7 +2366,7 @@
       "ultimoDia": "2027-01-04",
       "nota": "Solo el 04/01/2027. El anexo distingue 31 estaciones físicas (10%) y 33 puntos de Mi Enex (20%). En Ñemby ambos listados incluyen Acceso Sur y Perpetuo Socorro, y Manuel Ortiz Guerrero y De la Victoria. Las bases exigen la aplicación Sudameris y POS Infonet de Bancard. Límite mensual de compra por cuenta compartido entre canales. Excluye ENEX SEGMENTACIÓN, otras redes y subredes, débito, prepagas, Bancard Check, Gift, Gourmet, Móvil, Productivas y Corporativas o Empresariales. No acumulable.",
       "src": "https://www.sudameris.com.py/descargas/documentos/6b3576d5564ec778150954/B%26C-ENEX-APPMIENEX_04.01.26.pdf",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "sinMapa": true,
       "tiers": [
         {
@@ -2401,7 +2415,7 @@
       "ultimoDia": "2026-12-15",
       "nota": "El límite mensual por cuenta se comparte entre las estaciones adheridas y la app Vamos.",
       "src": "https://www.sudameris.com.py/descargas/documentos/6ae3994e556dd654412354/B%26C-COPETROL-JULIO26v2.pdf",
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "sinMapa": true
     },
     {
@@ -2451,7 +2465,7 @@
       "nota": "Solo en estaciones del anexo, entre ellas Manuel Ortiz Guerrero antes del acceso al cerro Ñemby, Mcal. López en Shopping Pinedo y Cacique Lambaré con Panchito López. Tope mensual por cuenta, adicionales incluidos. Reintegro el primer día hábil posterior al procesamiento. No acumulable. Excluye prepagas, Gourmet, Bancard Check y empresariales.",
       "src": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20PUMA%20ENERGY.pdf",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2026-12-30",
       "diaTexto": "Miércoles"
     },
@@ -2487,7 +2501,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "tiers": [
         {
           "t": "Classic y Gold",
@@ -2537,7 +2551,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-karol",
@@ -2574,7 +2588,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-redondo",
@@ -2608,7 +2622,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-arpe",
@@ -2642,7 +2656,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-mbokaja",
@@ -2676,7 +2690,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-la-curva",
@@ -2710,7 +2724,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-acahay",
@@ -2744,7 +2758,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-santani",
@@ -2778,7 +2792,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2026-12-25",
       "diaTexto": "Viernes"
     },
@@ -2814,7 +2828,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-tega-oil",
@@ -2848,7 +2862,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-petrosur-santa-rosa",
@@ -2882,7 +2896,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "tiers": [
         {
           "t": "Classic y Gold",
@@ -2930,7 +2944,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-petronor",
@@ -2964,7 +2978,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "tiers": [
         {
           "t": "Classic y Gold",
@@ -3012,7 +3026,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-petropar-pjc",
@@ -3046,7 +3060,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "tiers": [
         {
           "t": "Classic y Gold",
@@ -3094,7 +3108,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-corona-tres-m",
@@ -3128,7 +3142,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-obregon",
@@ -3162,7 +3176,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "interfisa-parador-carapegua",
@@ -3197,7 +3211,7 @@
       "pos": [
         "Bancard"
       ],
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "entidad": [
@@ -3231,7 +3245,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-combustible",
       "clave": "familiar-campo9",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pos": [
         "Bancard"
       ],
@@ -3270,7 +3284,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-combustible",
       "clave": "familiar-santani",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pos": [
         "Bancard"
       ],
@@ -3310,7 +3324,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-combustible",
       "clave": "familiar-guaira",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pos": [
         "Bancard"
       ],
@@ -3348,7 +3362,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-copetrol-bases-y-condiciones",
       "clave": "familiar-copetrol",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pos": [
         "Bancard"
       ],
@@ -3401,7 +3415,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-enex-horqueta-bases-y-condiciones",
       "clave": "familiar-enex-horqueta",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pos": [
         "Bancard"
       ],
@@ -3454,7 +3468,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-cooperativa-colonias-unidas-bases-y-condiciones",
       "clave": "familiar-ccu",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pos": [
         "Bancard"
       ],
@@ -3494,7 +3508,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-petromax-kokue-poty-bases-y-condiciones",
       "clave": "familiar-kokue-poty",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pos": [
         "Bancard"
       ],
@@ -3532,7 +3546,7 @@
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-petropar-capitan-miranda-bases-y-condiciones",
       "clave": "familiar-capitan-miranda",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "pos": [
         "Bancard"
       ],
@@ -3584,7 +3598,7 @@
       "nota": "Solo estaciones del anexo. En Ñemby figuran 3MG Ñemby (Manuel Ortiz Guerrero y Rosa Mística), 3MG Ñemby Pulp y Petrochaco Ñemby Pa’i Ñu (1.º de Mayo y Félix Pérez Cardozo). Pago con tarjeta de crédito por POS Bancard. Tope mensual por rubro y cuenta de tarjeta. Excluye empresariales, Agro y La Rural. No acumulable.",
       "src": "https://www.fpj.com.py/files/bases%20y%20cond%20petrochaco.pdf",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2026-12-30",
       "diaTexto": "Miércoles"
     },
@@ -3632,7 +3646,7 @@
       "nota": "Excluye compras desde la app de Petrosur. Crédito por POS Bancard. Tope mensual por rubro y cuenta de tarjeta. Excluye empresariales, Agro y La Rural. No acumulable.",
       "src": "https://www.fpj.com.py/images/1798660917.png",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2027-12-29",
       "diaTexto": "Miércoles",
       "pendiente": false,
@@ -3682,7 +3696,7 @@
       "nota": "Solo Compasa Concepción. Crédito por POS Bancard. Tope mensual por rubro y cuenta de tarjeta. Excluye empresariales, Agro y La Rural. No acumulable.",
       "src": "https://www.fpj.com.py/images/1798663579.png",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "ultimoDia": "2027-12-29",
       "diaTexto": "Miércoles",
       "pendiente": false,
@@ -3695,7 +3709,7 @@
       "per": "Mensual",
       "desde": null,
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "entidad": [
         "Banco Basa"
       ],
@@ -3726,7 +3740,7 @@
       "per": "Mensual",
       "desde": null,
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "entidad": [
         "Banco Basa"
       ],
@@ -3763,7 +3777,7 @@
       "per": "Mensual",
       "desde": null,
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "entidad": [
         "Banco Basa"
       ],
@@ -3792,7 +3806,7 @@
       "per": "Mensual",
       "desde": "2027-01-05",
       "sinMapa": true,
-      "verificada": "2027-01-01",
+      "verificada": "2027-01-02",
       "entidad": [
         "Banco Atlas"
       ],
@@ -3941,7 +3955,7 @@
       "sinMapa": true,
       "nota": "Solo seis estaciones Copetrol. En San Bernardino, Guillermo Nauman km 45,5 y Guillermo Nauman con Mainumby. En Encarnación, Ruta 1 con Av. Bernardino Caballero km 374, Av. Irrazábal con Curupayty, Av. Matiauda con Calle 5 y Av. San Roque González con Av. San Blas. Compra mínima de Gs. 200.000. Tope de compra acumulado por cuenta de tarjeta, sin período de renovación especificado. Solo crédito para consumo personal. Excluye prepagas, corporativas, Gourmet Card y Gift Card.",
       "src": "https://www.bancoatlas.com.py/web/beneficios",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "lambare-petrosur-cabal",
@@ -3969,7 +3983,7 @@
       "src": "https://www.lambare.coop.py/descuentos-en-petrosur-i41",
       "pendiente": true,
       "sinMapa": true,
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     },
     {
       "clave": "familiar-estaciones-verano",
@@ -4021,10 +4035,70 @@
       "nota": "Solo cuatro Copetrol. En San Bernardino, PM5R+892 y Av. Guillermo Naumann. En Luque, El Mirador junto al Cementerio Futuro sobre la ruta Luque–San Bernardino. En Ypacaraí, JP4C+39. Límites mensuales por tarjeta compartidos entre los cuatro locales. Solo crédito por POS Bancard/Infonet. Excluye empresariales, Gourmet y Móvil Cards. InterExa figura en el alcance, pero la mecánica no le asigna un tope ni confirma el reintegro.",
       "sinMapa": true,
       "src": "https://www.familiar.com.py/pdfs/promocionesybeneficios-estaciones-de-servicio-verano",
-      "verificada": "2027-01-01"
+      "verificada": "2027-01-02"
     }
   ],
   "cambios": [
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Zeta Banco · Enex · Mi Enex, POS y QR de Infonet · renovada hasta 26/06/2027, última carga 26/06/2027, beneficios por tarjeta actualizados, cambio de condiciones, vigente"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Petrobras · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Copetrol · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Energy · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Petrosur · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Petrochaco · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Petromax · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Puma Energy · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Ultra · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · HN Petróleos · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Enercon · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Grupo Laso · condiciones revisadas"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Continental · Petropar Curuguaty · última carga 22/01/2027, cambio de condiciones"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Interfisa · Petropar Capiibary · última carga 15/02/2027, cambio de condiciones"
+    },
+    {
+      "fecha": "2027-01-02",
+      "detalle": "Banco Interfisa · Shell San Roque (San Roque González), Shell Carapeguá · última carga 25/02/2027, cambio de condiciones"
+    },
     {
       "fecha": "2027-01-01",
       "detalle": "Banco Familiar · Copetrol GMG (Caaguazú) · renovada hasta 29/06/2027, cambio de condiciones, próxima"
